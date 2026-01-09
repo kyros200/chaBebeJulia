@@ -7,7 +7,6 @@ import BACK_URL from '../../const';
 import Button from '../shared/Button';
 import Input from '../shared/Input';
 import Header from '../Header';
-import Footer from '../Footer';
 
 const MainPage = () => {
 
@@ -40,7 +39,7 @@ const MainPage = () => {
             setItens(res.itens);
             setPedidos(res.pedidos);
             if(showInfo)
-                toast.success(`${res.itens.length} itens no banco!`)
+                toast.success(`O site está pronto!`)
         })
         .catch((e) => {
             toast.error(e)
