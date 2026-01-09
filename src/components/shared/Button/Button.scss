@@ -1,0 +1,29 @@
+@import '../../../variables';
+
+.buttonNajjar {
+    position: relative;
+    padding: 12px;
+    box-sizing: border-box;
+    color:$text-color;
+    background-color: #F38B96;
+    align-items: center;
+    cursor: pointer;
+
+    background-repeat: no-repeat !important;
+    background-size: 100% 100% !important;
+
+    box-shadow: 0px 0px 0px black;
+    transform: translate(0px, 0px);
+    transition: 250ms ease-in-out;
+
+    &:hover {
+        transform: translate(-10px, -10px);
+        box-shadow: 10px 10px 0px black;
+    }
+
+    &.disabled {
+        transform: inherit;
+        box-shadow: inherit;
+        background-color: #808080;
+    }
+}

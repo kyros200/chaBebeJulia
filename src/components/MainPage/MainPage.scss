@@ -1,0 +1,75 @@
+@import '../../variables.scss';
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    margin: 60px 0px;
+
+    .item-container {
+        width: $content-size-desk;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        margin: 50px 0 50px;
+
+        .item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            background-color: #FBF0EEc0;
+
+            width: 100%;
+
+            margin-bottom: 10px;
+            padding: 20px 12px;
+
+            border: 2px solid black;
+            border-radius: 12px;
+
+            &.disabled {
+                background-color: #a0a0a0;
+            }
+
+            .item-image {
+                width: 20%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            .item-name {
+                width: 20%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+            }
+            .item-want {
+                width: 20%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            .item-have {
+                width: 20%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            .item-button {
+                width: 20%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+        }
+
+        @media screen and (max-width: $mobile) {
+            width: 95%;
+        }
+    }
+}

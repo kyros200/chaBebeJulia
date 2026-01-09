@@ -1,0 +1,81 @@
+@import '../../variables.scss';
+
+.header-container {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    background-color: #ECB3B9;
+    text-align: center;
+    user-select: none;
+
+    padding: 10px 0px;
+
+    
+    display: flex;
+    justify-content: center;
+    
+    border-bottom: 2px solid black;
+
+    z-index: 3;
+    
+    .header-content {
+        width: $content-size-desk;
+        display: flex;
+        justify-content: space-between;
+
+        span {
+            font-family: 'Righteous', cursive;
+            text-decoration: none;
+            color: #f0f8ff;
+            font-size: 40px;
+            line-height: 40px;
+            user-select: none;
+            z-index: 3;
+        }
+
+        .header-login {
+            display: flex;
+
+            h6 {
+                font-family: 'Righteous', cursive;
+                text-decoration: none;
+                color: #f0f8ff;
+                font-size: 14px;
+                line-height: 40px;
+                user-select: none;
+                z-index: 3;
+                margin: 0;
+                margin-right: 4px;
+            }
+        }
+
+        @media screen and (max-width: $mobile) {
+            span {
+                margin-left: 8px;
+                font-size: 26px;
+            }
+        }
+    }
+
+}
+
+.modal-intro-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    span {
+        font-size: 20px;
+    }
+}
+
+.modal-intro-page {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+
+    span {
+        padding: 10px 0;
+    }
+}
