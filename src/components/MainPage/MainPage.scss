@@ -69,7 +69,40 @@
         }
 
         @media screen and (max-width: $mobile) {
-            width: 95%;
+            width: 100%;
+
+            .item {
+                width: 90%;
+                flex-direction: column;
+
+                .item-image {
+                    width: inherit;
+
+                    img {
+                        width: 300px;
+                        height: 300px;
+                    }
+                }
+                .item-name {
+                    width: inherit;
+
+                    font-size: 20px;
+                    margin: 20px 0;
+                }
+                .item-want {
+                    width: 20%;
+                }
+                .item-have {
+                    width: 20%;
+                }
+                .item-button {
+                    width: 100%;
+
+                    button {
+                        font-size: 18px;
+                    }
+                }
+            }
         }
     }
 }

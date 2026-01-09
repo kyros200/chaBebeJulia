@@ -22,13 +22,13 @@ const Header = () => {
             </div>
             <Modal open={isModalOpen}>
                 <div className='modal-intro-header'>
-                    <span>Como esse site funciona?</span>
-                    <Button onClick={() => {setIsModalOpen(false); localStorage.setItem('julia-tutorial', "yay")}}>X</Button>
                 </div>
                 <div className='modal-intro-page'>
-                    <span>Esse site foi feito com muito amor para a Júlia!</span>
-                    <span>Escolhemos alguns mimos para a Júlia, e esse site foi feito para acompanhar (...)</span>
-                    <span style={{fontWeight: '600'}}>Escolhendo algo, se quiser aproveite e mande uma mensagem pra Júlia! Iremos guardar ela com todo amor do mundo e mostraremos ela nos aniversários dela ao longo da vida!</span>
+                    <span>Oi! Júlia está chegando 🎉 Por isso, criamos esse site com muito amor para celebrar esse momento.</span>
+                    <span>Nele, você vai encontrar diferentes opções de presentes para a jujuba. É super fácil de navegar e escolher.</span>
+                    <span>Ao selecionar o mimo, você também pode deixar o seu nome e uma mensagem para a nossa pequena. 🐼 Vamos guardar com carinho para que ela possa ler no futuro. 🩷</span>
+                    <span>Ah! E não se preocupe: todas as imagens dos produtos são meramente ilustrativas.</span>
+                    <Button onClick={() => {setIsModalOpen(false); localStorage.setItem('julia-tutorial', "yay")}}>Ok!</Button>
                 </div>
             </Modal>
         </>

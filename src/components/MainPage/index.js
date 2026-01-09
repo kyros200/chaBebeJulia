@@ -111,12 +111,6 @@ const MainPage = () => {
             <div className='item-name'>
                 {element.name}
             </div>
-            {/* <div className='item-want'>
-                {element.qtd}
-            </div>
-            <div className='item-have'>
-                {howManyPedidos(element.id)}
-            </div> */}
             <div className='item-button'>
                 <Button disabled={howManyPedidos(element.id) >= element.qtd} onClick={() => addCarrinho(element)}>escolher esse!</Button>
             </div>
@@ -132,22 +126,22 @@ const MainPage = () => {
                     <ReactLoading type={"spin"} color="#ECB3B9" />
                 </Modal>
                 <Modal open={isFinalModalOpen}>
-                    <div style={{marginBottom: '20px'}}>
+                    <div style={{marginBottom: '20px', fontSize: '20px'}}>
                         <span>Você quer se identificar?</span>
                         <Input label='' value={userName} onChange={(e) => setUserName(e.target.value)} />
                     </div>
-                    <div style={{marginBottom: '20px'}}>
+                    <div style={{marginBottom: '20px', fontSize: '20px'}}>
                         <span>Você quer mandar uma mensagem para a Júlia?</span>
-                        <input type='checkbox' value={checkbox} onChange={(e) => setCheckbox(e.target.checked)}/>
+                        <input type='checkbox' value={checkbox} onChange={(e) => setCheckbox(e.target.checked)} style={{width: '20px', height: '20px', marginLeft: '8px'}} />
                     </div>
                     {checkbox ? 
                         <>
                             <div style={{marginBottom: '20px'}}>
-                                <span>Quer mandar a mensagem pra Júlia de quantos anos?</span>
+                                <span style={{fontSize: '20px'}}>Quer mandar a mensagem pra Júlia de quantos anos?</span>
                                 <Input type='number' label='' value={anosJulia} onChange={(e) => setAnosJulia(e.target.value)} />
                             </div>
                             <div style={{display: 'flex', flexDirection: 'column', marginBottom: '20px'}}>
-                                <span style={{marginBottom: '6px'}}>Escreva sua mensagem!</span>
+                                <span style={{marginBottom: '6px', fontSize: '20px'}}>Escreva sua mensagem!</span>
                                 <textarea value={mensagemJulia} onChange={(e) => setMensagemJulia(e.target.value)} />
                             </div>
                         </>
@@ -159,7 +153,7 @@ const MainPage = () => {
                     </div>
                 </Modal>
                 <Modal open={isMessageModalOpen}>
-                    Pronto! Muito obrigado por tudo! Obrigado por fazer parte nesse momento tão especial!
+                    Agradecemos por fazer parte deste momento tão especial e por todo o carinho com a Júlia! Nos vemos em breve! ❤️
                 </Modal>
                 <div className={`item-container`}>
                     {renderSets()}

@@ -50,9 +50,14 @@
         }
 
         @media screen and (max-width: $mobile) {
+            width: 95%;
             span {
                 margin-left: 8px;
-                font-size: 26px;
+                font-size: 36px;
+            }
+
+            button {
+                margin-right: 8px;
             }
         }
     }
@@ -77,5 +82,20 @@
 
     span {
         padding: 10px 0;
+    }
+
+    button {
+        width: 300px;
+        align-self: center;
+    }
+
+    @media screen and (max-width: $mobile) {
+        span {
+            font-size: 20px;
+        }
+
+        button {
+            font-size: 20px;
+        }
     }
 }
