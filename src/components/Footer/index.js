@@ -4,7 +4,7 @@ const Footer = ({carrinho}) => {
     return (
         <div className={`footer`}>
             <div className='text'>
-                Esse site baaaaaaa
+                Este site não é uma plataforma de compra!
             </div>
         </div>
     )
