@@ -15,12 +15,12 @@ const MainPage = () => {
     const [pedidos, setPedidos] = useState([])
     const [carrinho, setCarrinho] = useState([])
     const [isFinalModalOpen, setIsFinalModalOpen] = useState(false)
+    const [userName, setUserName] = useState('')
     const [checkbox, setCheckbox] = useState(false)
     const [anosJulia, setAnosJulia] = useState(10)
     const [mensagemJulia, setMensagemJulia] = useState('')
     const [isMessageModalOpen, setIsMessageModalOpen] = useState(false)
 
-    const [userName, setUserName] = useState('')
 
     useEffect(() => {
         load()
@@ -88,8 +88,10 @@ const MainPage = () => {
     }
 
     const addCarrinho = (item) => {
-        setCarrinho(item)
-        setIsFinalModalOpen(true)
+        if(howManyPedidos(item.id) < item.qtd) {
+            setCarrinho(item)
+            setIsFinalModalOpen(true)
+        }
     }
 
     const howManyPedidos = (itemId) => {
@@ -116,6 +118,12 @@ const MainPage = () => {
             </div>
         </div>  
         )})
+    }
+
+    const restartAll = () => {
+        setCheckbox(false)
+        setAnosJulia(10)
+        setMensagemJulia('')
     }
 
     return (
@@ -153,7 +161,11 @@ const MainPage = () => {
                     </div>
                 </Modal>
                 <Modal open={isMessageModalOpen}>
-                    Agradecemos por fazer parte deste momento tão especial e por todo o carinho com a Júlia! Nos vemos em breve! ❤️
+                    <div className='modalFinalMessage'>
+                        <span>Agradecemos por fazer parte deste momento tão especial e por todo o carinho com a Júlia! </span>
+                        <span>Nos vemos em breve! ❤️</span>
+                        <Button style={{alignSelf: 'center', width: 'fit-content'}} onClick={() => {setIsMessageModalOpen(false); restartAll()}}>Quero continuar vendo!</Button>
+                    </div>
                 </Modal>
                 <div className={`item-container`}>
                     {renderSets()}

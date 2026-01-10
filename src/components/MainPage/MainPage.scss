@@ -106,3 +106,14 @@
         }
     }
 }
+
+.modalFinalMessage {
+    display: flex;
+    flex-direction: column;
+
+    span {
+        font-size: 18px;
+        padding-bottom: 4px;
+        text-align: center;
+    }
+}

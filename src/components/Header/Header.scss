@@ -80,6 +80,10 @@
     justify-content: center;
     text-align: center;
 
+    .bold {
+        font-weight: 700;
+    }
+
     span {
         padding: 10px 0;
     }
@@ -91,7 +95,8 @@
 
     @media screen and (max-width: $mobile) {
         span {
-            font-size: 20px;
+            font-size: 18px;
+            padding: 4px 0;
         }
 
         button {

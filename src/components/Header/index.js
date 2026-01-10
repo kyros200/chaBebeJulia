@@ -25,9 +25,9 @@ const Header = () => {
                 </div>
                 <div className='modal-intro-page'>
                     <span>Oi! Júlia está chegando 🎉 Por isso, criamos esse site com muito amor para celebrar esse momento.</span>
-                    <span>Nele, você vai encontrar diferentes opções de presentes para a jujuba. É super fácil de navegar e escolher.</span>
+                    <span>Nele, você vai encontrar diferentes opções de presentes e levar para a Jujuba no dia do nosso chá de bebê! É super fácil de navegar e escolher.</span>
                     <span>Ao selecionar o mimo, você também pode deixar o seu nome e uma mensagem para a nossa pequena. 🐼 Vamos guardar com carinho para que ela possa ler no futuro. 🩷</span>
-                    <span>Ah! E não se preocupe: todas as imagens dos produtos são meramente ilustrativas.</span>
+                    <span className='bold'>Ah! E não se preocupe: todas as imagens dos produtos são meramente ilustrativas.</span>
                     <Button onClick={() => {setIsModalOpen(false); localStorage.setItem('julia-tutorial', "yay")}}>Ok!</Button>
                 </div>
             </Modal>
