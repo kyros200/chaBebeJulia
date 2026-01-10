@@ -121,6 +121,7 @@ const MainPage = () => {
     }
 
     const restartAll = () => {
+        load()
         setCheckbox(false)
         setAnosJulia(10)
         setMensagemJulia('')
