@@ -7,6 +7,7 @@ import BACK_URL from '../../const';
 import Button from '../shared/Button';
 import Input from '../shared/Input';
 import Header from '../Header';
+import Footer from '../Footer';
 
 const MainPage = () => {
 
@@ -172,7 +173,7 @@ const MainPage = () => {
                     {renderSets()}
                 </div>
             </div>
-            {/* <Footer carrinho={carrinho} /> */}
+            <Footer />
         </>
     )
 }

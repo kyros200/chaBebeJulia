@@ -4,10 +4,7 @@ const Footer = ({carrinho}) => {
     return (
         <div className={`footer`}>
             <div className='text'>
-                <span className="hatch"><a href="https://hatch.najjar.dev" target="_blank" rel="noreferrer" className="link">Hatch.</a></span> know who I am.
-            </div>
-            <div className='text'>
-                {new Date().getFullYear()} Made by Rafael Najjar
+                Esse site baaaaaaa
             </div>
         </div>
     )
